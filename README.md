@@ -1,1 +1,1 @@
-# Real-Time-Facial-Expression-Recognition-Automatic-Photo-capture
+# Real-Time-Facial-Expression-Recognition-and-Automatic-Photo-capture
