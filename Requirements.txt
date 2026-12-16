@@ -1,0 +1,11 @@
+1. torch
+2. torchvision
+3. numpy 
+4. matplotlib
+5. pillow
+6  convnext_tiny pre-trained model
+7. collections
+8. sklearn
+9. seaborn
+10. pandas 
+11. tensorflow
