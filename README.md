@@ -1,16 +1,11 @@
-# Real-Time-Facial-Expression-Recognition-and-Automatic-Photo-capture
+Project Title : Real-Time-Facial-Expression-Recognition-and-Automatic-Photo-capture
 
-# This application does more than detect and classfiy faces. It also has an automatic photo capture feature bases on a class-matching condition.   
+Brief One Line Summary : This application does more than detect and classfiy faces. It also has an automatic photo capture feature bases on a class-matching condition.   
 
-
-Overview
-
-This project combines real-time camera streaming, face detection, and on-device deep learning inference directly on an Android phone without requiring an internet connection.
+Overview : This project combines real-time camera streaming, face detection, and on-device deep learning inference directly on an Android phone without requiring an internet connection.
 and also it's automatic photo capture when all detected faces satisfy the selected class-matching condition.
 
-
-How It Works (Pipeline)
-
+How It Works (Pipeline):
 1. Live Camera Feed: Captures real-time video frames using CameraX.
 2. Face Detection: Scans each frame to locate faces and extract their bounding box coordinates.
 3. Face Cropping & Preprocessing: Crops each detected face from the camera frame, resizes it to the model's required input dimensions (e.g., 224x224), and applies pixel normalization.
@@ -18,7 +13,6 @@ How It Works (Pipeline)
 5. UI Overlay: Draws bounding boxes around detected faces and displays the predicted label on screen in real time.
 
 Key accomplishments:
-
 1.Trained a four-class facial expression classifier using pretrained ConvNeXt Tiny and transfer learning on 19,278 images.
  Classes :  ['angry', 'happy', 'sad', 'surprise']
  
@@ -38,10 +32,7 @@ Key accomplishments:
 
 9.Developed an automatic photo capture feature that captures a group photo when all detected faces have the same predicted class.
 
-
-
-Tech Stack
-
+Tools and Technologies:
 • Language: Kotlin / Python
 • IDE: Android Studio
 • Camera: Android Jetpack CameraX
@@ -50,13 +41,7 @@ Tech Stack
 • Model Training & Conversion: Python, PyTorch / TensorFlow, TFLite Converter 
 
 
-
-Project Structure
-
-Show Code
-Download diagram SVG
-
-
+Project Structure: 
 app/
     src/main/
         assets/
@@ -75,3 +60,8 @@ app/
             OverlayView.kt           # Draws bounding boxes and labels on screen
 
        AndroidManifest.xml           # # Camera permissions configuration
+
+Author & Contact : 
+Sangeeta Chouhan 
+Email : sangeetachouhan091@gmail.com
+linkedin Profile : https://www.linkedin.com/in/sangeeta-chouhan-07b70219b/
