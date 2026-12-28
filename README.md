@@ -65,7 +65,15 @@ Screenshot Pictures:
 <img width="224" height="498" alt="screenshot_angry_face" src="https://github.com/user-attachments/assets/92e87a01-6245-4277-a83e-c4f40b34c420" />
 <img width="224" height="498" alt="screenshot_happy_face" src="https://github.com/user-attachments/assets/4f27792c-6dc6-41b9-9e45-0817acd3c3d0" />
 <img width="224" height="498" alt="screenshot_surprise_face" src="https://github.com/user-attachments/assets/a9bd34de-ddc5-47ac-aadf-b3c0aea9482c" />
-<img width="224" height="498" alt="screenshot_sad_face" src="https://github.com/user-attachments/assets/ea91160a-0b52-498b-873a-bde7fa5324e3" />
+<img width="224" height="498" alt="screenshot_sad_face" src="https://github.com/user-attachments/assets/ea91160a-0b52-498b-873a-bde7fa5324e3" />   
+
+Screenshot Video:  
+
+
+https://github.com/user-attachments/assets/6a254468-caca-4613-b65f-c72d95cd3408
+
+
+
 
 
 
