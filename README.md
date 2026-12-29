@@ -66,6 +66,8 @@ Screenshot Pictures:
 <img width="224" height="498" alt="screenshot_happy_face" src="https://github.com/user-attachments/assets/4f27792c-6dc6-41b9-9e45-0817acd3c3d0" />
 <img width="224" height="498" alt="screenshot_surprise_face" src="https://github.com/user-attachments/assets/a9bd34de-ddc5-47ac-aadf-b3c0aea9482c" />
 <img width="224" height="498" alt="screenshot_sad_face" src="https://github.com/user-attachments/assets/ea91160a-0b52-498b-873a-bde7fa5324e3" />   
+<img width="1080" height="2400" alt="Screenshot_happy_family" src="https://github.com/user-attachments/assets/f2573d52-71dd-4fd0-97f9-89f5b77f3c75" />
+
 
 Screenshot Video:  
 
